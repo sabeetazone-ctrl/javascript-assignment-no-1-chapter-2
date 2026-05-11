@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Classroom Assignment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header><h1>Classroom Assignment Manager</h1></header>
+
+  <main>
+    <section class="card">
+      <h2>Add Student</h2>
+      <input id="studentName" placeholder="Student name" />
+      <button id="addStudentBtn">Add Student</button>
+    </section>
+
+    <section class="card">
+      <h2>Create Assignment</h2>
+      <input id="assignmentTitle" placeholder="Assignment title" />
+      <input id="assignmentDue" type="date" />
+      <button id="addAssignmentBtn">Create Assignment</button>
+    </section>
+
+    <section class="card">
+      <h2>Record Grade</h2>
+      <select id="studentSelect"></select>
+      <select id="assignmentSelect"></select>
+      <input id="scoreInput" type="number" min="0" max="100" placeholder="Score" />
+      <button id="addGradeBtn">Save Grade</button>
+    </section>
+
+    <section class="card">
+      <h2>Students</h2>
+      <ul id="studentsList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Assignments</h2>
+      <ul id="assignmentsList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Grades</h2>
+      <table id="gradesTable">
+        <thead><tr><th>Student</th><th>Assignment</th><th>Score</th><th>Actions</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p id="summary"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
